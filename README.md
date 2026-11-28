@@ -1,4 +1,4 @@
-![Header](./pizskuy-github.png)
+![Header](./banner.svg)
 
 ### 🛠️ Tech Stack & Tools
 
